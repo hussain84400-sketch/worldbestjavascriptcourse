@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main Gradient 3</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+      }
+      h1 {
+        margin-bottom: 90px;
+        font-weight: 900;
+        color: white;
+        font-size: 40px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        position: relative;
+      }
+      h1::before{
+        content: "";
+        border-top: 2px solid black;
+        display: block;
+        position: absolute;
+        width: 0%;
+        top: -3px;
+        left: 50%;  
+        transform: translateX(-50%);
+        transition: all 1s linear;
+      }
+
+      h1:hover::before{
+width: 730px;
+      }
+
+       h1::after{
+        content: "";
+        border-bottom: 2px solid black;
+        display:block;
+        position: absolute;
+        width: 0%;
+        top: 115%;
+        left: 50%;
+        transform: translateX(-50%);
+        transition: all 1s linear;
+      }
+
+       h1:hover::after{
+width: 700px;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        background-image: linear-gradient( 
+          to right top,
+          #ff0091,
+          #f000a8,
+          #db1bc0,
+          #bc32d6,
+          #9245ea,
+          #6b67f9,
+          #3f7fff,
+          #0092ff,
+          #00b2ff,
+          #00cfff,
+          #00e8ff,
+          #00ffef
+        );
+      }
+      .button {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        letter-spacing: 1px;
+        font-size: 18px;
+        color: white;
+        padding: 15px 60px;
+        border-radius: 25px;
+        background-color: #051937;
+        border: none;
+        margin-right: 30px;
+        margin-left: 180px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        transition: all 0.3s ease;
+      }
+
+      .button2:hover {
+        box-shadow:
+          rgba(255, 255, 255) 0px 0px 0px 2px,
+          rgba(255, 255, 255) 0px 0px 0px -1px,
+          rgba(255, 255, 255) 0px 1px 0px inset;
+      }
+
+      .button:hover {
+        box-shadow:
+          rgba(255, 255, 255) 0px 0px 0px 2px,
+          rgba(255, 255, 255) 0px 0px 0px -1px,
+          rgba(255, 255, 255) 0px 1px 0px inset;
+      }
+
+      .button3:hover {
+        box-shadow:
+          rgba(255, 255, 255) 0px 0px 0px 2px,
+          rgba(255, 255, 255) 0px 0px 0px -1px,
+          rgba(255, 255, 255) 0px 1px 0px inset;
+      }
+
+      .button2 {
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        font-size: 18px;
+        color: white;
+        padding: 15px 60px;
+        border-radius: 25px;
+        background-color: #a8eb12;
+        border: none;
+        margin-left: 30px;
+        margin-bottom: 50px;
+      }
+
+      .button3 {
+        margin-top: -30px;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        font-size: 18px;
+        color: white;
+        padding: 15px 60px;
+        border-radius: 25px;
+        background-color: #00c9b7;
+        border: none;
+        margin-left: 310px;
+        margin-bottom: 90px;
+      }
+
+      h2 {
+        margin-bottom: -195px;
+        margin-left: 200px;
+        font-weight: 700;
+        font-size: 15px;
+        color: white;
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      }
+
+      .copyCode {
+        margin-top: 200px;
+        padding-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+        margin-left: 200px;
+        height: 90px;
+        width: 400px;
+        background-color: rgb(182, 178, 178, 0.2);
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        border-radius: 5px;
+        box-shadow:
+          rgb(204, 219, 232) 3px 3px 6px 0px inset,
+          rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+      }
+      .icons{
+        display: flex;
+        gap: 3rem;
+        color: white;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 600;
+        margin-bottom: 65px;
+        margin-left: 140px;
+        margin-top: -30px;
+      }
+      .top-left:hover{
+        color: black;
+      }
+      .left:hover{
+        color: black;
+      }
+      .top:hover{
+        color: black;
+      }
+      .top-right:hover{
+        color: black;
+      }
+      .bottom:hover{
+        color: black;
+      }
+      .bottom-left:hover{
+        color: black;
+      }
+      .right:hover{
+        color: black;
+      }
+      .bottom-right:hover{
+        color: black;
+      }
+
+      .top-right {
+        font-size: 20px;
+      }
+
+      .right {
+        font-size: 20px;
+      }
+
+      .bottom-right {
+        font-size: 20px;
+      }
+
+      .bottom {
+        font-size: 20px;
+      }
+
+      .bottom-left {
+        font-size: 20px;
+      }
+
+      .left {
+        font-size: 20px;
+      }
+
+      .top-left {
+        font-size: 20px;
+      }
+
+      .top {
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <h1>Generate a CSS Color Gradient (3)</h1>
+      <div class="icons" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="top-right">T-R</div>
+        <div class="right">R</div>
+        <div class="bottom-right">B-R</div>
+        <div class="bottom">B</div>
+        <div class="bottom-left">B-L</div>
+        <div class="left">L</div>
+        <div class="top-left">T-L</div>
+        <div class="top">T</div>
+      </div>
+      <div>
+        <button class="button" data-aos="zoom-in" data-aos-duration="1000">#c0ff37</button>
+        <button class="button2" data-aos="zoom-in" data-aos-duration="1000">#0b69f7</button>
+      </div>
+      <div class="new" data-aos="zoom-in" data-aos-duration="1000">
+        <button class="button3">#00000</button>
+      </div>
+      <h2 data-aos="zoom-in" data-aos-duration="1000">Click to copy CSS code</h2>
+      <div class="copyCode" data-aos="zoom-in" data-aos-duration="1000">
+        background-image: linear-gradient(to right,rgb(174, 255, 0),rgb(11,
+        105, 247,rgb(255,3,255)));
+      </div>
+    </section>
+
+    <script>
+      let myBtn1 = document.querySelector(".button");
+      let myBtn2 = document.querySelector(".button2");
+      let myCopyDiv = document.querySelector(".copyCode");
+      let myBtn3 = document.querySelector(".button3");
+      let myTopRight = document.querySelector(".top-right");
+      let myRight = document.querySelector(".right");
+      let myBottomRight = document.querySelector(".bottom-right");
+      let myBottom = document.querySelector(".bottom");
+      let myBottomLeft = document.querySelector(".bottom-left");
+      let myLeft = document.querySelector(".left");
+      let myTopLeft = document.querySelector(".top-left");
+      let myTop = document.querySelector(".top");
+
+      let rgb1 = "#db1bc0";
+      let rgb2 = "#0092ff";
+      let rgb3 = "#00ffef";
+
+      const myFunction = () => {
+        let values = "123456789abcdefg";
+        let color = "#";
+        for (let i = 0; i < 6; i++) {
+          color = color + values[Math.floor(Math.random() * 16)];
+        }
+        return color;
+      };
+
+      const HandleButtonEvent1 = () => {
+        myBtn1.innerText = rgb1;
+        rgb1 = myFunction();
+        console.log(rgb1);
+        document.body.style.backgroundImage = `linear-gradient(to right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to right,${rgb1},${rgb2},${rgb3});`;
+      };
+      const HandleButtonEvent2 = () => {
+        rgb2 = myFunction();
+        myBtn2.innerText = rgb2;
+        console.log(rgb2);
+        document.body.style.backgroundImage = `linear-gradient(to  right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to right,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent3 = () => {
+        let rgb3 = myFunction();
+        myBtn3.innerText = rgb3;
+        console.log(rgb3);
+        document.body.style.backgroundImage = `linear-gradient(to right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to right,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent4 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to top right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to top right,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent5 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to right,${rgb1},${rgb2},${rgb3});`;
+      };
+      const HandleButtonEvent6 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to bottom right,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to bottom right,${rgb1},${rgb2},${rgb3});`;
+      };
+      const HandleButtonEvent7 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to bottom ,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to bottom ,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent8 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to bottom left,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to bottom left,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent9 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to left,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to left,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      const HandleButtonEvent10 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to top left,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to top left,${rgb1},${rgb2},${rgb3});`;
+      };
+      const HandleButtonEvent11 = () => {
+        console.log("click");
+        document.body.style.backgroundImage = `linear-gradient(to top,${rgb1},${rgb2},${rgb3})`;
+        myCopyDiv.innerHTML = `background-image: linear-gradient(to top,${rgb1},${rgb2},${rgb3});`;
+      };
+
+      myBtn1.addEventListener("click", HandleButtonEvent1);
+      myBtn2.addEventListener("click", HandleButtonEvent2);
+      myBtn3.addEventListener("click", HandleButtonEvent3);
+      myTopRight.addEventListener("click", HandleButtonEvent4);
+      myRight.addEventListener("click", HandleButtonEvent5);
+      myBottomRight.addEventListener("click", HandleButtonEvent6);
+      myBottom.addEventListener("click", HandleButtonEvent7);
+      myBottomLeft.addEventListener("click", HandleButtonEvent8);
+      myLeft.addEventListener("click", HandleButtonEvent9);
+      myTopLeft.addEventListener("click", HandleButtonEvent10);
+      myTop.addEventListener("click", HandleButtonEvent11);
+      
+      myCopyDiv.addEventListener("click",()=>{ alert("Copied to Clip-board")
+        navigator.clipboard.writeText(myCopyDiv.innerText )
+      })
+      
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
